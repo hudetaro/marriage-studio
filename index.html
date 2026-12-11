@@ -3,6 +3,14 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<!-- Google tag (gtag.js) : Google広告 コンバージョン計測 -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=AW-18602682812"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'AW-18602682812');
+</script>
 <title>結婚相談所 マリッジクリエイトNeo｜あなたの結婚を、いっしょにつくる冒険へ（IBJ加盟・全国オンライン）</title>
 <meta name="description" content="結婚相談所マリッジクリエイトNeoは、婚活を「いっしょにつくる冒険」に変えるIBJ加盟の結婚相談所です。マリッジクリエイターが、プロフィール作りからお見合い・交際・成婚まで、全国オンラインで伴走します。">
 <meta property="og:title" content="結婚相談所 マリッジクリエイトNeo">
@@ -636,6 +644,13 @@ addEventListener('load',()=>loaded=true);
 const t=setInterval(()=>{v=Math.min(loaded?100:92,v+(loaded?12:Math.random()*9+3));bar.style.width=v+'%';pct.textContent=Math.floor(v)+'%';if(v>=100){clearInterval(t);setTimeout(fin,350)}},120);
 setTimeout(()=>{loaded=true},4000);
 document.getElementById('ldSkip').onclick=()=>{clearInterval(t);fin()};})();
+</script>
+<script>
+// LINEボタンが押されたら Google広告に「申し込み」を知らせる（新しいタブで開くので待たない）
+document.addEventListener('click',function(e){
+  var a=e.target.closest&&e.target.closest('a[href*="lin.ee/"]');
+  if(a&&typeof gtag==='function'){gtag('event','conversion',{send_to:'AW-18602682812/pUTxCOfD98kdELzTuaZF'});}
+},true);
 </script>
 </body>
 </html>
